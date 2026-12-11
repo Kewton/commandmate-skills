@@ -1,7 +1,7 @@
 schema_version: 1
 id: cmate-handoff
 name: cmate-handoff
-version: 0.1.0
+version: 0.1.1
 summary: 次のセッションが環境から読み直せないもの（意図・次の一手・人への質問・決定・罠）を mem に残し、再開のときに brief から取り戻す手順。正本から導けるものは書かない。mode が on のブランチでだけ動く。
 description: |-
   CommandMate の mem（ブランチごとの型付きの項目）を使って、セッションをまたいで作業を引き継ぐ手順である。目的は、次のセッション（次のあなた、あるいは別の Agent）が環境から読み直せないもの、すなわち意図・次の一手・人への質問とその答え待ち・人の決定・罠（試して駄目だったこと）を取り戻すことにある。
@@ -84,8 +84,8 @@ risk_rationale: >-
   credential は読まない。network へは接続せず、commandmate CLI が local の API を叩くだけである。
 files:
   - path: SKILL.md
-    sha256: 75b8d9aec41168fb6cd1d8cda4d7a9f844b06e879ae0d7f998639a91b1d00526
-    size: 17626
+    sha256: 3ed3737c62cb17f3a5079dc7c1a9adbfef348de335dee505cea063b3e4913d32
+    size: 18149
     kind: skill_md
     executable: false
     script: false
@@ -96,8 +96,8 @@ files:
     executable: false
     script: false
   - path: references/changelog.md
-    sha256: 409caf8675ecf92181e5506e78d30f0aa50c200c027c12c7665c759369f8651b
-    size: 1756
+    sha256: f43906e7727bf393914bd4fe1195225891105dae100375c993e5c1b645ecc645
+    size: 2380
     kind: instruction
     executable: false
     script: false
